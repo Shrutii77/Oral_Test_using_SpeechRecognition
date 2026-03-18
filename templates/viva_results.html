@@ -1,0 +1,3 @@
+{% for result in result %}
+<p></p>{{ result.question.text }}} - Your answer: {{  result.user_answer }} {%  if result.is_correct %}(Correct) {%  else %}(Incorrect){%  endif %}<p/>
+{% endfor %}

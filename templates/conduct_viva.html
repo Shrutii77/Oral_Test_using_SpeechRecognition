@@ -1,0 +1,6 @@
+<h2>{{ question.text }}</h2>
+<form method="post" action="{% url 'exam:conduct_exam' question.id %}">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <input type="submit" value="Submit Answer">
+</form>
